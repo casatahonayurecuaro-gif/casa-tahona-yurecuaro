@@ -25,6 +25,6 @@ El logo completo conserva la rueda de tahona, los rayos, el arco y la leyenda «
 | Dorado | `#C4A16A` | Rayos y detalles de la marca |
 | Marfil | `#F6EBDD` | Letras sobre oscuro y fondo del ícono |
 
-Los textos operativos y acciones conservan colores de alto contraste. El dorado se reserva a los elementos de la marca. En el acceso de escritorio el logo completo se sitúa abajo a la izquierda, con al menos 32 px de margen inferior. En móvil aparece en el encabezado, sobre el formulario.
+Los textos operativos y acciones conservan colores de alto contraste. El dorado se reserva a los elementos de la marca. En el acceso de escritorio el logo completo está centrado en el panel oscuro, ocupa el 80 % del ancho y se limita por la altura de la ventana. En móvil aparece en el encabezado, sobre el formulario.
 
 Los archivos de uso están en `public/brand/`. Los PNG del logo y símbolo tienen canal alfa. El ícono de aplicación usa fondo marfil para conservar su lectura en pestañas claras y oscuras.

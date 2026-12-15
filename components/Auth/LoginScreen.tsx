@@ -127,7 +127,6 @@ const LoginScreen: React.FC<LoginScreenProps> = ({ isSupabaseConfigured, error, 
       <div className="ui-login-brand">
         <div className="ui-login-identity">
           <img className="ui-login-logo" src="/brand/casa-tahona-logo.png" alt="Casa Tahona · Vinos y Licores" width={1275} height={1233} fetchPriority="high" />
-          <span>Yurécuaro</span>
         </div>
       </div>
       <section className="ui-login-main" aria-labelledby="login-title">
