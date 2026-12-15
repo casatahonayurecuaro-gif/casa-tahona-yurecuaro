@@ -28,3 +28,9 @@ Se incorporan Wrangler y OpenNext con versiones fijadas, configuración del Work
 El intento remoto del 15 de diciembre terminó con `Unknown argument: build` al pasar `--no-build` a Wrangler desde OpenNext. Se retira esa opción y el comando personalizado de compilación de Wrangler. Workers Builds ejecuta `npm run build:cloudflare` y después `npm run deploy`. La aceptación incluye ejecutar el comando de publicación con `--dry-run` y confirmar que genera el paquete sin subirlo.
 
 La verificación `npm run deploy -- --dry-run` terminó con código 0 en Wrangler 4.173.1, empaquetó el Worker y mostró el enlace correcto a `casa-tahona-yurecuaro`.
+
+## Valores públicos de producción
+
+CT-09.01 y CT-12.03. La versión publicada seguía usando una clave distinta de la clave anon verificada con Supabase. La URL y la clave anon públicas de producción se guardan en `wrangler.jsonc`. El comando de compilación lee esos mismos valores y los proporciona a OpenNext. La aceptación comprueba que la clave compilada coincide con la configurada en el Worker y que el acceso del administrador y la API de empleados funcionan desde el sitio publicado.
+
+La compilación local incorporó exactamente la clave anon validada en Supabase. `npm run deploy -- --dry-run` confirmó los mismos dos valores públicos como variables del Worker.

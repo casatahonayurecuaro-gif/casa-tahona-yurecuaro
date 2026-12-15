@@ -18,5 +18,9 @@
       "binding": "WORKER_SELF_REFERENCE",
       "service": "casa-tahona-yurecuaro"
     }
-  ]
+  ],
+  "vars": {
+    "NEXT_PUBLIC_SUPABASE_URL": "https://nubpemwemuwmcbvergmm.supabase.co",
+    "NEXT_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im51YnBlbXdlbXV3bWNidmVyZ21tIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTcyNDk2NDEsImV4cCI6MjExMjgyNTY0MX0.AbMaad_YPub3ARw63yATPgdV6M1URLeY3q2j7Dfpu8M"
+  }
 }

@@ -62,10 +62,14 @@ El Worker se llama `casa-tahona-yurecuaro`. `wrangler.jsonc` fija ese nombre y e
 
 En Workers Builds usa `npm run build:cloudflare` como build command y `npm run deploy` como deploy command. El primer paso genera el paquete OpenNext y el segundo publica ese paquete. Para validar el comando de publicación localmente, ejecuta `npm run deploy -- --dry-run` después de compilar.
 
-En Settings → Build → Build variables and secrets, configura `NEXT_PUBLIC_SUPABASE_URL` y `NEXT_PUBLIC_SUPABASE_ANON_KEY` con el proyecto Supabase remoto. En Settings → Variables and Secrets agrega también esas dos variables y `SUPABASE_SERVICE_ROLE_KEY` como secreto del servidor. El cambio de variables públicas requiere un nuevo build. Wrangler conserva las variables configuradas en el panel.
+La URL y la clave anon públicas del proyecto Supabase remoto se mantienen en `wrangler.jsonc → vars`. El comando `build:cloudflare` usa esos valores durante la compilación y Wrangler los aplica al servidor. Para cambiar de proyecto, actualiza ambos valores allí y despliega. En Settings → Variables and Secrets configura `SUPABASE_SERVICE_ROLE_KEY` como secreto del servidor para el mismo proyecto.
 
 La configuración habilita la URL `workers.dev`. Si el panel sigue mostrando la URL deshabilitada después del despliegue, se habilita en Settings → Domains & Routes. La URL concreta depende del subdominio de la cuenta Cloudflare.
 
 Para probar Workers localmente, ejecuta `npm run preview`. Se verificó la sesión en Chrome, navegación a Configuración y validación autenticada de la API de empleados con Supabase Docker. La verificación del sitio publicado requiere acceso a su URL y sus variables de producción.
 
 Referencias del adaptador y de sus variables en [OpenNext](https://opennext.js.org/cloudflare/get-started) y [variables de entorno](https://opennext.js.org/cloudflare/howtos/env-vars).
+
+## Activación de la base de nube
+
+El 15 de diciembre se aplicaron las 17 migraciones de este proyecto al Supabase `nubpemwemuwmcbvergmm`, se crearon Casa Tahona y Yurécuaro y se provisionó la cuenta administradora solicitada. La comprobación posterior del historial de migraciones indicó que la base estaba actualizada. La conexión PostgreSQL usa el Session pooler por IPv4. Las credenciales administrativas están en archivos locales excluidos de Git.
