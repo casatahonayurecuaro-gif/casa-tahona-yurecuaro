@@ -55,3 +55,17 @@ El primer administrador de una organización se provisiona mediante Supabase Aut
 9. Probar impresora QZ Tray/cajón y PDFs; configurar el dispositivo real. El cierre automático ocurre al consultar/operar caja; si se necesita ejecución puntual sin usuarios conectados, agregar un scheduler bajo una especificación nueva.
 
 La migración de datos históricos, archivos externos y usuarios del sistema anterior es una operación distinta de publicar el código y no está ejecutada.
+
+## Cloudflare Workers
+
+El Worker se llama `casa-tahona-yurecuaro`. `wrangler.jsonc` fija ese nombre y el mismo servicio en `WORKER_SELF_REFERENCE`. OpenNext genera `.open-next/worker.js` y los recursos estáticos. Los archivos `.dev.vars`, `.wrangler/` y `.open-next/` quedan excluidos del repositorio.
+
+En Workers Builds se pueden conservar los comandos actuales `npm run build` y `npx wrangler deploy`. El comando de compilación de Wrangler prepara el paquete OpenNext. Para evitar compilar Next.js dos veces en CI, usa `npm run build:cloudflare` como build command y `npm run deploy` como deploy command.
+
+En Settings → Build → Build variables and secrets, configura `NEXT_PUBLIC_SUPABASE_URL` y `NEXT_PUBLIC_SUPABASE_ANON_KEY` con el proyecto Supabase remoto. En Settings → Variables and Secrets agrega también esas dos variables y `SUPABASE_SERVICE_ROLE_KEY` como secreto del servidor. El cambio de variables públicas requiere un nuevo build. Wrangler conserva las variables configuradas en el panel.
+
+La configuración habilita la URL `workers.dev`. Si el panel sigue mostrando la URL deshabilitada después del despliegue, se habilita en Settings → Domains & Routes. La URL concreta depende del subdominio de la cuenta Cloudflare.
+
+Para probar Workers localmente, ejecuta `npm run preview`. Se verificó la sesión en Chrome, navegación a Configuración y validación autenticada de la API de empleados con Supabase Docker. La verificación del sitio publicado requiere acceso a su URL y sus variables de producción.
+
+Referencias del adaptador y de sus variables en [OpenNext](https://opennext.js.org/cloudflare/get-started) y [variables de entorno](https://opennext.js.org/cloudflare/howtos/env-vars).

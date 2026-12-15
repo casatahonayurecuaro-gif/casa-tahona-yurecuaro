@@ -38,6 +38,8 @@
   "exclude": [
     "node_modules",
     "supabase/functions",
-    "tests/fixtures"
+    "tests/fixtures",
+    ".open-next",
+    ".wrangler"
   ]
 }

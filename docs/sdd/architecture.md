@@ -42,3 +42,5 @@ Los documentos usan bucket privado y enlaces firmados renovados al listar. Stora
 ## Dependencias verificadas
 
 Next.js App Router, cliente browser-only para el módulo heredado y Tailwind compilado localmente. Versiones exactas fijadas en `package-lock.json`. Referencias de diseño: [Next.js](https://nextjs.org/docs/app), [Supabase RLS](https://supabase.com/docs/guides/database/postgres/row-level-security). Inter y recursos de marca se sirven localmente.
+
+El despliegue en Cloudflare Workers usa OpenNext y la configuración versionada de `wrangler.jsonc`. El mismo nombre identifica el Worker y su enlace interno. Los secretos se proporcionan desde Cloudflare siguiendo la [guía operativa](../operations.md).

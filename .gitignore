@@ -8,3 +8,7 @@ test-results/
 .local-access.json
 supabase/.temp/
 supabase/.branches/
+.open-next/
+.wrangler/
+.dev.vars
+.dev.vars.*

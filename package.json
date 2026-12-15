@@ -18,26 +18,31 @@
     "local:seed": "node scripts/seed-local.mjs",
     "local:access": "node -e \"console.log(JSON.stringify(JSON.parse(require('node:fs').readFileSync('.local-access.json','utf8')),null,2))\"",
     "test:browser": "node tests/browser.smoke.mjs",
-    "verify:source": "node scripts/verify-source.mjs"
+    "verify:source": "node scripts/verify-source.mjs",
+    "build:cloudflare": "opennextjs-cloudflare build",
+    "deploy": "opennextjs-cloudflare deploy -- --keep-vars --no-build",
+    "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview -- --no-build"
   },
   "dependencies": {
-    "next": "16.5.1",
-    "react": "^19.2.3",
-    "react-dom": "^19.2.3",
     "@supabase/supabase-js": "^2.90.1",
     "lucide-react": "^0.562.0",
+    "next": "16.5.1",
     "pdf-lib": "^1.17.1",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
     "recharts": "^2.12.7"
   },
   "devDependencies": {
-    "typescript": "~5.8.2",
+    "@opennextjs/cloudflare": "1.21.0",
+    "@playwright/test": "latest",
     "@types/node": "^22.14.0",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
-    "tailwindcss": "^3.4.19",
-    "postcss": "^8.5.6",
     "autoprefixer": "^10.4.23",
-    "@playwright/test": "latest",
-    "supabase": "3.6.0"
+    "postcss": "^8.5.6",
+    "supabase": "3.6.0",
+    "tailwindcss": "^3.4.19",
+    "typescript": "~5.8.2",
+    "wrangler": "4.173.1"
   }
 }
