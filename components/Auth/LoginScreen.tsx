@@ -1,5 +1,5 @@
 import React, { useMemo, useState } from 'react';
-import { ArrowLeft, ArrowRight, Check, CircleAlert, Eye, EyeOff, LoaderCircle, Lock, ShieldCheck, UserRound, Wine } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Check, CircleAlert, Eye, EyeOff, LoaderCircle, Lock, ShieldCheck, UserRound } from 'lucide-react';
 
 interface LoginScreenProps {
   isSupabaseConfigured: boolean;
@@ -126,8 +126,7 @@ const LoginScreen: React.FC<LoginScreenProps> = ({ isSupabaseConfigured, error, 
     <main className="ui-login">
       <div className="ui-login-brand">
         <div className="ui-login-identity">
-          <span className="ui-brand-mark"><Wine size={27} strokeWidth={1.5} aria-hidden="true" /></span>
-          <p>Casa Tahona</p>
+          <img className="ui-login-logo" src="/brand/casa-tahona-logo.png" alt="Casa Tahona · Vinos y Licores" width={1275} height={1233} fetchPriority="high" />
           <span>Yurécuaro</span>
         </div>
       </div>

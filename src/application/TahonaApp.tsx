@@ -2,7 +2,7 @@
 import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
-import { ChevronDown, ChevronRight, LogOut, MapPin, Menu, Wine, X } from 'lucide-react';
+import { ChevronDown, ChevronRight, LogOut, MapPin, Menu, X } from 'lucide-react';
 import WorkspaceSkeleton from './WorkspaceSkeleton';
 import { useOverlayFocus } from '../../components/common/useOverlayFocus';
 import LoginScreen from '../../components/Auth/LoginScreen';
@@ -135,7 +135,7 @@ export default function TahonaApp({ children }: { children: ReactNode }) {
         tabIndex={-1}
       >
         <div className="ui-sidebar-brand">
-          <div className="ui-brand-mark"><Wine size={24} strokeWidth={1.6} aria-hidden="true" /></div>
+          <div className="ui-brand-mark"><img src="/brand/casa-tahona-icon.png" alt="" width={36} height={36} /></div>
           <div><p>Casa Tahona</p><span>{selected.branch.name}</span></div>
           <button type="button" className="ui-sidebar-close" aria-label="Cerrar menú" onClick={closeMenu}><X size={20} /></button>
         </div>
