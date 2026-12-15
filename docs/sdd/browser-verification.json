@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-15T03:52:16.722Z",
+  "results": [
+    {
+      "route": "ventas",
+      "status": "rendered"
+    },
+    {
+      "route": "compras",
+      "status": "rendered"
+    },
+    {
+      "route": "productos",
+      "status": "rendered"
+    },
+    {
+      "route": "consumo",
+      "status": "rendered"
+    },
+    {
+      "route": "inventario",
+      "status": "rendered"
+    },
+    {
+      "route": "clientes",
+      "status": "rendered"
+    },
+    {
+      "route": "reportes",
+      "status": "rendered"
+    },
+    {
+      "route": "corte-personalizado",
+      "status": "rendered"
+    },
+    {
+      "route": "campanas",
+      "status": "rendered"
+    },
+    {
+      "route": "auditorias",
+      "status": "rendered"
+    },
+    {
+      "route": "configuracion",
+      "status": "rendered"
+    },
+    {
+      "route": "mobile-navigation",
+      "status": "rendered"
+    }
+  ],
+  "errors": [],
+  "responses": []
+}

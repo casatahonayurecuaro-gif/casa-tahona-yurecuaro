@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-14T20:37:26.811Z",
+  "database": "Supabase Docker local, PostgreSQL 17",
+  "results": [
+    {
+      "name": "Autenticación y membresía real de Supabase",
+      "status": "passed",
+      "ms": 5
+    },
+    {
+      "name": "Anon no puede leer ni escribir catálogo ni ejecutar RPC",
+      "status": "passed",
+      "ms": 12
+    },
+    {
+      "name": "Sin sucursal explícita no hay datos operativos",
+      "status": "passed",
+      "ms": 10
+    },
+    {
+      "name": "Catálogo: categorías, unidades, productos, equivalencias y stock",
+      "status": "passed",
+      "ms": 47
+    },
+    {
+      "name": "Cliente con crédito, monedero y dirección",
+      "status": "passed",
+      "ms": 35
+    },
+    {
+      "name": "Compra atómica incrementa existencias y costo",
+      "status": "passed",
+      "ms": 28
+    },
+    {
+      "name": "Compra inválida revierte cabecera, partidas y stock",
+      "status": "passed",
+      "ms": 30
+    },
+    {
+      "name": "Caja abre por cajero sin duplicar sesiones",
+      "status": "passed",
+      "ms": 17
+    },
+    {
+      "name": "Venta atómica con monedero y pago dividido conserva datos y stock",
+      "status": "passed",
+      "ms": 45
+    },
+    {
+      "name": "Venta sin stock no deja cabecera ni reduce monedero",
+      "status": "passed",
+      "ms": 23
+    },
+    {
+      "name": "Ventas concurrentes no venden las mismas existencias",
+      "status": "passed",
+      "ms": 28
+    },
+    {
+      "name": "Inventario físico conserva stock; exige observación y un activo por sucursal",
+      "status": "passed",
+      "ms": 48
+    },
+    {
+      "name": "Consumo reserva stock, permite editar y liquidar sin descontar dos veces",
+      "status": "passed",
+      "ms": 102
+    },
+    {
+      "name": "Cancelar consumo exige motivo y repone stock una vez",
+      "status": "passed",
+      "ms": 38
+    },
+    {
+      "name": "Auditoría registra actor real y no permite editar ni borrar eventos",
+      "status": "passed",
+      "ms": 16
+    },
+    {
+      "name": "Reportes CRM y cortes consultan relaciones reales",
+      "status": "passed",
+      "ms": 78
+    },
+    {
+      "name": "Campañas: segmentación, destinatarios y promoción",
+      "status": "passed",
+      "ms": 31
+    },
+    {
+      "name": "Storage privado permite adjuntos solo al usuario autorizado",
+      "status": "passed",
+      "ms": 72
+    },
+    {
+      "name": "Venta a crédito, abono, edición y eliminación mantienen la deuda",
+      "status": "passed",
+      "ms": 173
+    },
+    {
+      "name": "Recarga de monedero persiste saldo e historial",
+      "status": "passed",
+      "ms": 40
+    },
+    {
+      "name": "Cancelación de venta de monedero restaura saldo y stock exactamente una vez",
+      "status": "passed",
+      "ms": 57
+    },
+    {
+      "name": "Compra cancelada revierte existencias una sola vez",
+      "status": "passed",
+      "ms": 55
+    },
+    {
+      "name": "Campaña sin teléfono registra fallo sin enviar mensajes",
+      "status": "passed",
+      "ms": 93
+    },
+    {
+      "name": "Corte personalizado y cierre de caja calculan conciliación",
+      "status": "passed",
+      "ms": 81
+    },
+    {
+      "name": "Aislamiento real entre sucursales y organizaciones y rechazo de FK cruzadas",
+      "status": "passed",
+      "ms": 75
+    }
+  ]
+}

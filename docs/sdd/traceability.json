@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "CT-01.01",
+    "feature": "Apertura de caja por cajero",
+    "spec": "docs/sdd/modules/sales.md",
+    "screen": "components/Vinos/VinosPOSScreen.tsx",
+    "service": "services/vinos/sales.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-01.02",
+    "feature": "Caja abierta obligatoria",
+    "spec": "docs/sdd/modules/sales.md",
+    "screen": "components/Vinos/VinosPOSScreen.tsx",
+    "service": "services/vinos/sales.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-01.03",
+    "feature": "Cierre y conciliación de efectivo",
+    "spec": "docs/sdd/modules/sales.md",
+    "screen": "components/Vinos/VinosPOSScreen.tsx",
+    "service": "services/vinos/sales.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-01.04",
+    "feature": "Cierre de cajas vencidas",
+    "spec": "docs/sdd/modules/sales.md",
+    "screen": "components/Vinos/VinosPOSScreen.tsx",
+    "service": "services/vinos/sales.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-01.05",
+    "feature": "Historial de aperturas y cierres",
+    "spec": "docs/sdd/modules/sales.md",
+    "screen": "components/Vinos/VinosPOSScreen.tsx",
+    "service": "services/vinos/sales.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-01.06",
+    "feature": "Impresión del corte de caja",
+    "spec": "docs/sdd/modules/sales.md",
+    "screen": "components/Vinos/VinosPOSScreen.tsx",
+    "service": "services/vinos/sales.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-01.07",
+    "feature": "Consulta y búsqueda de productos",
+    "spec": "docs/sdd/modules/sales.md",
+    "screen": "components/Vinos/VinosPOSScreen.tsx",
+    "service": "services/vinos/sales.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-01.08",
+    "feature": "Carrito y presentaciones de venta",
+    "spec": "docs/sdd/modules/sales.md",
+    "screen": "components/Vinos/VinosPOSScreen.tsx",
+    "service": "services/vinos/sales.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-01.09",
+    "feature": "Precio automático por volumen",
+    "spec": "docs/sdd/modules/sales.md",
+    "screen": "components/Vinos/VinosPOSScreen.tsx",
+    "service": "services/vinos/sales.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-01.10",
+    "feature": "Precio especial por producto",
+    "spec": "docs/sdd/modules/sales.md",
+    "screen": "components/Vinos/VinosPOSScreen.tsx",
+    "service": "services/vinos/sales.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-01.11",
+    "feature": "Validación y descuento de existencias",
+    "spec": "docs/sdd/modules/sales.md",
+    "screen": "components/Vinos/VinosPOSScreen.tsx",
+    "service": "services/vinos/sales.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-01.12",
+    "feature": "Venta a público general o cliente registrado",
+    "spec": "docs/sdd/modules/sales.md",
+    "screen": "components/Vinos/VinosPOSScreen.tsx",
+    "service": "services/vinos/sales.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-01.13",
+    "feature": "Consulta financiera rápida del cliente",
+    "spec": "docs/sdd/modules/sales.md",
+    "screen": "components/Vinos/VinosPOSScreen.tsx",
+    "service": "services/vinos/sales.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-01.14",
+    "feature": "Efectivo y cálculo de cambio",
+    "spec": "docs/sdd/modules/sales.md",
+    "screen": "components/Vinos/VinosPOSScreen.tsx",
+    "service": "services/vinos/sales.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-01.15",
+    "feature": "Registro de pago por transferencia o tarjeta",
+    "spec": "docs/sdd/modules/sales.md",
+    "screen": "components/Vinos/VinosPOSScreen.tsx",
+    "service": "services/vinos/sales.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-01.16",
+    "feature": "Comisión por pago con tarjeta",
+    "spec": "docs/sdd/modules/sales.md",
+    "screen": "components/Vinos/VinosPOSScreen.tsx",
+    "service": "services/vinos/sales.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-01.17",
+    "feature": "Venta a crédito",
+    "spec": "docs/sdd/modules/sales.md",
+    "screen": "components/Vinos/VinosPOSScreen.tsx",
+    "service": "services/vinos/sales.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-01.18",
+    "feature": "Pago mixto de crédito y contado",
+    "spec": "docs/sdd/modules/sales.md",
+    "screen": "components/Vinos/VinosPOSScreen.tsx",
+    "service": "services/vinos/sales.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-01.19",
+    "feature": "Pago con saldo a favor",
+    "spec": "docs/sdd/modules/sales.md",
+    "screen": "components/Vinos/VinosPOSScreen.tsx",
+    "service": "services/vinos/sales.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-01.20",
+    "feature": "Descuento manual con justificación",
+    "spec": "docs/sdd/modules/sales.md",
+    "screen": "components/Vinos/VinosPOSScreen.tsx",
+    "service": "services/vinos/sales.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-01.21",
+    "feature": "Canje de cupones y promociones",
+    "spec": "docs/sdd/modules/sales.md",
+    "screen": "components/Vinos/VinosPOSScreen.tsx",
+    "service": "services/vinos/sales.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-01.22",
+    "feature": "Nota de venta e impresión",
+    "spec": "docs/sdd/modules/sales.md",
+    "screen": "components/Vinos/VinosPOSScreen.tsx",
+    "service": "services/vinos/sales.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-01.23",
+    "feature": "Consulta y filtros de ventas",
+    "spec": "docs/sdd/modules/sales.md",
+    "screen": "components/Vinos/VinosPOSScreen.tsx",
+    "service": "services/vinos/sales.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-01.24",
+    "feature": "Cambio del tipo de pago de una venta",
+    "spec": "docs/sdd/modules/sales.md",
+    "screen": "components/Vinos/VinosPOSScreen.tsx",
+    "service": "services/vinos/sales.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-01.25",
+    "feature": "Cancelación de venta con motivo",
+    "spec": "docs/sdd/modules/sales.md",
+    "screen": "components/Vinos/VinosPOSScreen.tsx",
+    "service": "services/vinos/sales.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-01.26",
+    "feature": "Observaciones de la venta",
+    "spec": "docs/sdd/modules/sales.md",
+    "screen": "components/Vinos/VinosPOSScreen.tsx",
+    "service": "services/vinos/sales.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-02.01",
+    "feature": "Registro de compra de mercancía",
+    "spec": "docs/sdd/modules/purchases.md",
+    "screen": "components/Vinos/VinosPurchasesScreen.tsx",
+    "service": "services/vinos/purchases.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-02.02",
+    "feature": "Búsqueda y escaneo de productos",
+    "spec": "docs/sdd/modules/purchases.md",
+    "screen": "components/Vinos/VinosPurchasesScreen.tsx",
+    "service": "services/vinos/purchases.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-02.03",
+    "feature": "Alta de producto durante una entrada",
+    "spec": "docs/sdd/modules/purchases.md",
+    "screen": "components/Vinos/VinosPurchasesScreen.tsx",
+    "service": "services/vinos/purchases.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-02.04",
+    "feature": "Presentaciones y costos de compra",
+    "spec": "docs/sdd/modules/purchases.md",
+    "screen": "components/Vinos/VinosPurchasesScreen.tsx",
+    "service": "services/vinos/purchases.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-02.05",
+    "feature": "Entrada de mercancía vinculada a compra",
+    "spec": "docs/sdd/modules/purchases.md",
+    "screen": "components/Vinos/VinosPurchasesScreen.tsx",
+    "service": "services/vinos/purchases.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-02.06",
+    "feature": "Marcado de compra a crédito",
+    "spec": "docs/sdd/modules/purchases.md",
+    "screen": "components/Vinos/VinosPurchasesScreen.tsx",
+    "service": "services/vinos/purchases.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-02.07",
+    "feature": "Historial y detalle de compras",
+    "spec": "docs/sdd/modules/purchases.md",
+    "screen": "components/Vinos/VinosPurchasesScreen.tsx",
+    "service": "services/vinos/purchases.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-02.08",
+    "feature": "Edición de datos de compra",
+    "spec": "docs/sdd/modules/purchases.md",
+    "screen": "components/Vinos/VinosPurchasesScreen.tsx",
+    "service": "services/vinos/purchases.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-02.09",
+    "feature": "Baja de compra con motivo",
+    "spec": "docs/sdd/modules/purchases.md",
+    "screen": "components/Vinos/VinosPurchasesScreen.tsx",
+    "service": "services/vinos/purchases.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-02.10",
+    "feature": "Alta y consulta de proveedores",
+    "spec": "docs/sdd/modules/purchases.md",
+    "screen": "components/Vinos/VinosPurchasesScreen.tsx",
+    "service": "services/vinos/purchases.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-02.11",
+    "feature": "Edición y baja de proveedores",
+    "spec": "docs/sdd/modules/purchases.md",
+    "screen": "components/Vinos/VinosPurchasesScreen.tsx",
+    "service": "services/vinos/purchases.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-02.12",
+    "feature": "Resumen de compras",
+    "spec": "docs/sdd/modules/purchases.md",
+    "screen": "components/Vinos/VinosPurchasesScreen.tsx",
+    "service": "services/vinos/purchases.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-03.01",
+    "feature": "Alta y edición de productos",
+    "spec": "docs/sdd/modules/products.md",
+    "screen": "components/Vinos/VinosProductsScreen.tsx",
+    "service": "services/vinos/products.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-03.02",
+    "feature": "Búsqueda y filtros del catálogo",
+    "spec": "docs/sdd/modules/products.md",
+    "screen": "components/Vinos/VinosProductsScreen.tsx",
+    "service": "services/vinos/products.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-03.03",
+    "feature": "Gestión de categorías",
+    "spec": "docs/sdd/modules/products.md",
+    "screen": "components/Vinos/VinosProductsScreen.tsx",
+    "service": "services/vinos/products.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-03.04",
+    "feature": "Gestión de unidades de medida",
+    "spec": "docs/sdd/modules/products.md",
+    "screen": "components/Vinos/VinosProductsScreen.tsx",
+    "service": "services/vinos/products.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-03.05",
+    "feature": "Equivalencias entre unidades",
+    "spec": "docs/sdd/modules/products.md",
+    "screen": "components/Vinos/VinosProductsScreen.tsx",
+    "service": "services/vinos/products.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-03.06",
+    "feature": "Configuración de producto divisible",
+    "spec": "docs/sdd/modules/products.md",
+    "screen": "components/Vinos/VinosProductsScreen.tsx",
+    "service": "services/vinos/products.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-03.07",
+    "feature": "Tres niveles de precio",
+    "spec": "docs/sdd/modules/products.md",
+    "screen": "components/Vinos/VinosProductsScreen.tsx",
+    "service": "services/vinos/products.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-03.08",
+    "feature": "Umbrales de precio por cantidad",
+    "spec": "docs/sdd/modules/products.md",
+    "screen": "components/Vinos/VinosProductsScreen.tsx",
+    "service": "services/vinos/products.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-03.09",
+    "feature": "Modo de precio único",
+    "spec": "docs/sdd/modules/products.md",
+    "screen": "components/Vinos/VinosProductsScreen.tsx",
+    "service": "services/vinos/products.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-03.10",
+    "feature": "Sugerencia de precios desde el costo",
+    "spec": "docs/sdd/modules/products.md",
+    "screen": "components/Vinos/VinosProductsScreen.tsx",
+    "service": "services/vinos/products.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-03.11",
+    "feature": "Consulta de existencias y mínimos",
+    "spec": "docs/sdd/modules/products.md",
+    "screen": "components/Vinos/VinosProductsScreen.tsx",
+    "service": "services/vinos/products.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-03.12",
+    "feature": "Ajuste manual de stock",
+    "spec": "docs/sdd/modules/products.md",
+    "screen": "components/Vinos/VinosProductsScreen.tsx",
+    "service": "services/vinos/products.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-03.13",
+    "feature": "Corrección del último costo de compra",
+    "spec": "docs/sdd/modules/products.md",
+    "screen": "components/Vinos/VinosProductsScreen.tsx",
+    "service": "services/vinos/products.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-03.14",
+    "feature": "Estadísticas del producto",
+    "spec": "docs/sdd/modules/products.md",
+    "screen": "components/Vinos/VinosProductsScreen.tsx",
+    "service": "services/vinos/products.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-03.15",
+    "feature": "Historial de movimientos del producto",
+    "spec": "docs/sdd/modules/products.md",
+    "screen": "components/Vinos/VinosProductsScreen.tsx",
+    "service": "services/vinos/products.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-03.16",
+    "feature": "Listado de productos en PDF",
+    "spec": "docs/sdd/modules/products.md",
+    "screen": "components/Vinos/VinosProductsScreen.tsx",
+    "service": "services/vinos/products.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-03.17",
+    "feature": "Baja protegida de productos",
+    "spec": "docs/sdd/modules/products.md",
+    "screen": "components/Vinos/VinosProductsScreen.tsx",
+    "service": "services/vinos/products.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-04.01",
+    "feature": "Alta y edición de clientes",
+    "spec": "docs/sdd/modules/customers.md",
+    "screen": "components/Vinos/VinosCustomersScreen.tsx",
+    "service": "services/vinos/customerMgmt.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-04.02",
+    "feature": "Directorio y búsqueda de clientes",
+    "spec": "docs/sdd/modules/customers.md",
+    "screen": "components/Vinos/VinosCustomersScreen.tsx",
+    "service": "services/vinos/customerMgmt.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-04.03",
+    "feature": "Tipos y preferencias del cliente",
+    "spec": "docs/sdd/modules/customers.md",
+    "screen": "components/Vinos/VinosCustomersScreen.tsx",
+    "service": "services/vinos/customerMgmt.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-04.04",
+    "feature": "Consulta de nivel y estado comercial",
+    "spec": "docs/sdd/modules/customers.md",
+    "screen": "components/Vinos/VinosCustomersScreen.tsx",
+    "service": "services/vinos/customerMgmt.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-04.05",
+    "feature": "Archivos del expediente del cliente",
+    "spec": "docs/sdd/modules/customers.md",
+    "screen": "components/Vinos/VinosCustomersScreen.tsx",
+    "service": "services/vinos/customerMgmt.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-04.06",
+    "feature": "Baja de cliente con motivo",
+    "spec": "docs/sdd/modules/customers.md",
+    "screen": "components/Vinos/VinosCustomersScreen.tsx",
+    "service": "services/vinos/customerMgmt.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-04.07",
+    "feature": "Configuración de límite de crédito",
+    "spec": "docs/sdd/modules/customers.md",
+    "screen": "components/Vinos/VinosCustomersScreen.tsx",
+    "service": "services/vinos/customerMgmt.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-04.08",
+    "feature": "Resumen financiero del cliente",
+    "spec": "docs/sdd/modules/customers.md",
+    "screen": "components/Vinos/VinosCustomersScreen.tsx",
+    "service": "services/vinos/customerMgmt.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-04.09",
+    "feature": "Consulta de notas de venta a crédito",
+    "spec": "docs/sdd/modules/customers.md",
+    "screen": "components/Vinos/VinosCustomersScreen.tsx",
+    "service": "services/vinos/customerMgmt.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-04.10",
+    "feature": "Registro de abono por nota de venta",
+    "spec": "docs/sdd/modules/customers.md",
+    "screen": "components/Vinos/VinosCustomersScreen.tsx",
+    "service": "services/vinos/customerMgmt.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-04.11",
+    "feature": "Formas de pago de abonos",
+    "spec": "docs/sdd/modules/customers.md",
+    "screen": "components/Vinos/VinosCustomersScreen.tsx",
+    "service": "services/vinos/customerMgmt.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-04.12",
+    "feature": "Historial y búsqueda de abonos",
+    "spec": "docs/sdd/modules/customers.md",
+    "screen": "components/Vinos/VinosCustomersScreen.tsx",
+    "service": "services/vinos/customerMgmt.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-04.13",
+    "feature": "Edición y eliminación de abonos",
+    "spec": "docs/sdd/modules/customers.md",
+    "screen": "components/Vinos/VinosCustomersScreen.tsx",
+    "service": "services/vinos/customerMgmt.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-04.14",
+    "feature": "Comprobantes adjuntos de abonos",
+    "spec": "docs/sdd/modules/customers.md",
+    "screen": "components/Vinos/VinosCustomersScreen.tsx",
+    "service": "services/vinos/customerMgmt.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-04.15",
+    "feature": "Impresión y reimpresión de abonos",
+    "spec": "docs/sdd/modules/customers.md",
+    "screen": "components/Vinos/VinosCustomersScreen.tsx",
+    "service": "services/vinos/customerMgmt.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-04.16",
+    "feature": "Estado de cuenta en PDF",
+    "spec": "docs/sdd/modules/customers.md",
+    "screen": "components/Vinos/VinosCustomersScreen.tsx",
+    "service": "services/vinos/customerMgmt.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-04.17",
+    "feature": "Habilitación de saldo a favor",
+    "spec": "docs/sdd/modules/customers.md",
+    "screen": "components/Vinos/VinosCustomersScreen.tsx",
+    "service": "services/vinos/customerMgmt.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-04.18",
+    "feature": "Recarga de saldo a favor",
+    "spec": "docs/sdd/modules/customers.md",
+    "screen": "components/Vinos/VinosCustomersScreen.tsx",
+    "service": "services/vinos/customerMgmt.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-04.19",
+    "feature": "Historial de recargas y consumos",
+    "spec": "docs/sdd/modules/customers.md",
+    "screen": "components/Vinos/VinosCustomersScreen.tsx",
+    "service": "services/vinos/customerMgmt.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-04.20",
+    "feature": "Historial de saldo en PDF",
+    "spec": "docs/sdd/modules/customers.md",
+    "screen": "components/Vinos/VinosCustomersScreen.tsx",
+    "service": "services/vinos/customerMgmt.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-05.01",
+    "feature": "Consulta por periodo",
+    "spec": "docs/sdd/modules/reports.md",
+    "screen": "components/Vinos/VinosReportsScreen.tsx",
+    "service": "services/vinos/reports.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-05.02",
+    "feature": "Indicadores comerciales",
+    "spec": "docs/sdd/modules/reports.md",
+    "screen": "components/Vinos/VinosReportsScreen.tsx",
+    "service": "services/vinos/reports.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-05.03",
+    "feature": "Utilidad estimada y porcentaje",
+    "spec": "docs/sdd/modules/reports.md",
+    "screen": "components/Vinos/VinosReportsScreen.tsx",
+    "service": "services/vinos/reports.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-05.04",
+    "feature": "Valor estimado del inventario",
+    "spec": "docs/sdd/modules/reports.md",
+    "screen": "components/Vinos/VinosReportsScreen.tsx",
+    "service": "services/vinos/reports.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-05.05",
+    "feature": "Ventas y utilidad por periodo",
+    "spec": "docs/sdd/modules/reports.md",
+    "screen": "components/Vinos/VinosReportsScreen.tsx",
+    "service": "services/vinos/reports.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-05.06",
+    "feature": "Análisis por día y horario",
+    "spec": "docs/sdd/modules/reports.md",
+    "screen": "components/Vinos/VinosReportsScreen.tsx",
+    "service": "services/vinos/reports.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-05.07",
+    "feature": "Ranking de productos más vendidos",
+    "spec": "docs/sdd/modules/reports.md",
+    "screen": "components/Vinos/VinosReportsScreen.tsx",
+    "service": "services/vinos/reports.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-05.08",
+    "feature": "Productos rentables y con pérdida",
+    "spec": "docs/sdd/modules/reports.md",
+    "screen": "components/Vinos/VinosReportsScreen.tsx",
+    "service": "services/vinos/reports.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-05.09",
+    "feature": "Listado de productos con poco inventario",
+    "spec": "docs/sdd/modules/reports.md",
+    "screen": "components/Vinos/VinosReportsScreen.tsx",
+    "service": "services/vinos/reports.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-05.10",
+    "feature": "Revisión y reimpresión de cierres",
+    "spec": "docs/sdd/modules/reports.md",
+    "screen": "components/Vinos/VinosReportsScreen.tsx",
+    "service": "services/vinos/reports.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-05.11",
+    "feature": "Detalle de ventas de un corte",
+    "spec": "docs/sdd/modules/reports.md",
+    "screen": "components/Vinos/VinosReportsScreen.tsx",
+    "service": "services/vinos/reports.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-06.01",
+    "feature": "Corte por fecha y hora",
+    "spec": "docs/sdd/modules/custom-cut.md",
+    "screen": "components/Vinos/VinosCustomCutScreen.tsx",
+    "service": "services/vinos/cashRegister.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-06.02",
+    "feature": "Corte por cajero o de todos",
+    "spec": "docs/sdd/modules/custom-cut.md",
+    "screen": "components/Vinos/VinosCustomCutScreen.tsx",
+    "service": "services/vinos/cashRegister.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-06.03",
+    "feature": "Impresión del corte reconstruido",
+    "spec": "docs/sdd/modules/custom-cut.md",
+    "screen": "components/Vinos/VinosCustomCutScreen.tsx",
+    "service": "services/vinos/cashRegister.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-07.01",
+    "feature": "Creación guiada de campañas",
+    "spec": "docs/sdd/modules/campaigns.md",
+    "screen": "components/Vinos/VinosCampaignsScreen.tsx",
+    "service": "services/vinos/campaigns.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-07.02",
+    "feature": "Filtros combinados de destinatarios",
+    "spec": "docs/sdd/modules/campaigns.md",
+    "screen": "components/Vinos/VinosCampaignsScreen.tsx",
+    "service": "services/vinos/campaigns.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-07.03",
+    "feature": "Selección manual de destinatarios",
+    "spec": "docs/sdd/modules/campaigns.md",
+    "screen": "components/Vinos/VinosCampaignsScreen.tsx",
+    "service": "services/vinos/campaigns.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-07.04",
+    "feature": "Plantillas y personalización de mensajes",
+    "spec": "docs/sdd/modules/campaigns.md",
+    "screen": "components/Vinos/VinosCampaignsScreen.tsx",
+    "service": "services/vinos/campaigns.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-07.05",
+    "feature": "Código de promoción por cliente",
+    "spec": "docs/sdd/modules/campaigns.md",
+    "screen": "components/Vinos/VinosCampaignsScreen.tsx",
+    "service": "services/vinos/campaigns.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-07.06",
+    "feature": "Envío masivo por WhatsApp",
+    "spec": "docs/sdd/modules/campaigns.md",
+    "screen": "components/Vinos/VinosCampaignsScreen.tsx",
+    "service": "services/vinos/campaigns.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-07.07",
+    "feature": "Resultado e historial de campañas",
+    "spec": "docs/sdd/modules/campaigns.md",
+    "screen": "components/Vinos/VinosCampaignsScreen.tsx",
+    "service": "services/vinos/campaigns.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-07.08",
+    "feature": "Consulta del uso de promociones",
+    "spec": "docs/sdd/modules/campaigns.md",
+    "screen": "components/Vinos/VinosCampaignsScreen.tsx",
+    "service": "services/vinos/campaigns.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-07.09",
+    "feature": "Eliminación de borradores con motivo",
+    "spec": "docs/sdd/modules/campaigns.md",
+    "screen": "components/Vinos/VinosCampaignsScreen.tsx",
+    "service": "services/vinos/campaigns.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-08.01",
+    "feature": "Bitácora de operaciones",
+    "spec": "docs/sdd/modules/audit.md",
+    "screen": "components/Vinos/VinosAuditScreen.tsx",
+    "service": "services/vinos/../audit/audit.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-08.02",
+    "feature": "Búsqueda y filtros de auditoría",
+    "spec": "docs/sdd/modules/audit.md",
+    "screen": "components/Vinos/VinosAuditScreen.tsx",
+    "service": "services/vinos/../audit/audit.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-08.03",
+    "feature": "Consulta de motivos y detalle de ventas",
+    "spec": "docs/sdd/modules/audit.md",
+    "screen": "components/Vinos/VinosAuditScreen.tsx",
+    "service": "services/vinos/../audit/audit.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-08.04",
+    "feature": "Conteos de eventos y usuarios",
+    "spec": "docs/sdd/modules/audit.md",
+    "screen": "components/Vinos/VinosAuditScreen.tsx",
+    "service": "services/vinos/../audit/audit.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-09.01",
+    "feature": "Acceso por usuario y módulo",
+    "spec": "docs/sdd/modules/shared.md",
+    "screen": "components/Vinos/../Auth/LoginScreen.tsx",
+    "service": "services/vinos/documentUpload.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-09.02",
+    "feature": "Asignación de sucursal Casa Tahona",
+    "spec": "docs/sdd/modules/shared.md",
+    "screen": "components/Vinos/../Auth/LoginScreen.tsx",
+    "service": "services/vinos/documentUpload.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-09.03",
+    "feature": "Persistencia separada de la operación",
+    "spec": "docs/sdd/modules/shared.md",
+    "screen": "components/Vinos/../Auth/LoginScreen.tsx",
+    "service": "services/vinos/documentUpload.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-09.04",
+    "feature": "Generación de documentos PDF",
+    "spec": "docs/sdd/modules/shared.md",
+    "screen": "components/Vinos/../Auth/LoginScreen.tsx",
+    "service": "services/vinos/documentUpload.service.ts",
+    "validation": "Prueba de humo del módulo + validación manual específica; ver verification.md para cobertura automática real"
+  },
+  {
+    "id": "CT-10.01",
+    "feature": "Crear salida",
+    "spec": "docs/sdd/modules/consumption.md",
+    "screen": "components/Vinos/VinosConsumptionScreen.tsx",
+    "service": "services/vinos/consumption.service.ts",
+    "validation": "tests/database.integration.mjs; ticket/PDF y alertas también requieren validación manual"
+  },
+  {
+    "id": "CT-10.02",
+    "feature": "Bloqueo por vencimientos",
+    "spec": "docs/sdd/modules/consumption.md",
+    "screen": "components/Vinos/VinosConsumptionScreen.tsx",
+    "service": "services/vinos/consumption.service.ts",
+    "validation": "tests/database.integration.mjs; ticket/PDF y alertas también requieren validación manual"
+  },
+  {
+    "id": "CT-10.03",
+    "feature": "Editar salida abierta",
+    "spec": "docs/sdd/modules/consumption.md",
+    "screen": "components/Vinos/VinosConsumptionScreen.tsx",
+    "service": "services/vinos/consumption.service.ts",
+    "validation": "tests/database.integration.mjs; ticket/PDF y alertas también requieren validación manual"
+  },
+  {
+    "id": "CT-10.04",
+    "feature": "Liquidar",
+    "spec": "docs/sdd/modules/consumption.md",
+    "screen": "components/Vinos/VinosConsumptionScreen.tsx",
+    "service": "services/vinos/consumption.service.ts",
+    "validation": "tests/database.integration.mjs; ticket/PDF y alertas también requieren validación manual"
+  },
+  {
+    "id": "CT-10.05",
+    "feature": "Crédito",
+    "spec": "docs/sdd/modules/consumption.md",
+    "screen": "components/Vinos/VinosConsumptionScreen.tsx",
+    "service": "services/vinos/consumption.service.ts",
+    "validation": "tests/database.integration.mjs; ticket/PDF y alertas también requieren validación manual"
+  },
+  {
+    "id": "CT-10.06",
+    "feature": "Cancelar salida",
+    "spec": "docs/sdd/modules/consumption.md",
+    "screen": "components/Vinos/VinosConsumptionScreen.tsx",
+    "service": "services/vinos/consumption.service.ts",
+    "validation": "tests/database.integration.mjs; ticket/PDF y alertas también requieren validación manual"
+  },
+  {
+    "id": "CT-10.07",
+    "feature": "Revertir venta liquidada",
+    "spec": "docs/sdd/modules/consumption.md",
+    "screen": "components/Vinos/VinosConsumptionScreen.tsx",
+    "service": "services/vinos/consumption.service.ts",
+    "validation": "tests/database.integration.mjs; ticket/PDF y alertas también requieren validación manual"
+  },
+  {
+    "id": "CT-10.08",
+    "feature": "Alertas",
+    "spec": "docs/sdd/modules/consumption.md",
+    "screen": "components/Vinos/VinosConsumptionScreen.tsx",
+    "service": "services/vinos/consumption.service.ts",
+    "validation": "tests/database.integration.mjs; ticket/PDF y alertas también requieren validación manual"
+  },
+  {
+    "id": "CT-10.09",
+    "feature": "Ticket",
+    "spec": "docs/sdd/modules/consumption.md",
+    "screen": "components/Vinos/VinosConsumptionScreen.tsx",
+    "service": "services/vinos/consumption.service.ts",
+    "validation": "tests/database.integration.mjs; ticket/PDF y alertas también requieren validación manual"
+  },
+  {
+    "id": "CT-11.01",
+    "feature": "Historial y búsqueda",
+    "spec": "docs/sdd/modules/physical-inventory.md",
+    "screen": "components/Vinos/VinosPhysicalInventoryScreen.tsx",
+    "service": "services/vinos/physicalInventory.service.ts",
+    "validation": "tests/database.integration.mjs; ticket/PDF y alertas también requieren validación manual"
+  },
+  {
+    "id": "CT-11.02",
+    "feature": "Un inventario activo",
+    "spec": "docs/sdd/modules/physical-inventory.md",
+    "screen": "components/Vinos/VinosPhysicalInventoryScreen.tsx",
+    "service": "services/vinos/physicalInventory.service.ts",
+    "validation": "tests/database.integration.mjs; ticket/PDF y alertas también requieren validación manual"
+  },
+  {
+    "id": "CT-11.03",
+    "feature": "Captura",
+    "spec": "docs/sdd/modules/physical-inventory.md",
+    "screen": "components/Vinos/VinosPhysicalInventoryScreen.tsx",
+    "service": "services/vinos/physicalInventory.service.ts",
+    "validation": "tests/database.integration.mjs; ticket/PDF y alertas también requieren validación manual"
+  },
+  {
+    "id": "CT-11.04",
+    "feature": "Diferencias",
+    "spec": "docs/sdd/modules/physical-inventory.md",
+    "screen": "components/Vinos/VinosPhysicalInventoryScreen.tsx",
+    "service": "services/vinos/physicalInventory.service.ts",
+    "validation": "tests/database.integration.mjs; ticket/PDF y alertas también requieren validación manual"
+  },
+  {
+    "id": "CT-11.05",
+    "feature": "Guardar captura",
+    "spec": "docs/sdd/modules/physical-inventory.md",
+    "screen": "components/Vinos/VinosPhysicalInventoryScreen.tsx",
+    "service": "services/vinos/physicalInventory.service.ts",
+    "validation": "tests/database.integration.mjs; ticket/PDF y alertas también requieren validación manual"
+  },
+  {
+    "id": "CT-11.06",
+    "feature": "Eliminar inventario",
+    "spec": "docs/sdd/modules/physical-inventory.md",
+    "screen": "components/Vinos/VinosPhysicalInventoryScreen.tsx",
+    "service": "services/vinos/physicalInventory.service.ts",
+    "validation": "tests/database.integration.mjs; ticket/PDF y alertas también requieren validación manual"
+  },
+  {
+    "id": "CT-11.07",
+    "feature": "PDF",
+    "spec": "docs/sdd/modules/physical-inventory.md",
+    "screen": "components/Vinos/VinosPhysicalInventoryScreen.tsx",
+    "service": "services/vinos/physicalInventory.service.ts",
+    "validation": "tests/database.integration.mjs; ticket/PDF y alertas también requieren validación manual"
+  },
+  {
+    "id": "CT-12.01",
+    "feature": "Sucursales",
+    "spec": "docs/sdd/modules/settings.md",
+    "screen": "components/Configuration/ConfigurationScreen.tsx",
+    "service": "services/configuration.ts",
+    "validation": "tests/configuration.integration.mjs y tests/browser.smoke.mjs"
+  },
+  {
+    "id": "CT-12.02",
+    "feature": "Roles y permisos por función",
+    "spec": "docs/sdd/modules/settings.md",
+    "screen": "components/Configuration/ConfigurationScreen.tsx",
+    "service": "services/configuration.ts",
+    "validation": "tests/configuration.integration.mjs y tests/browser.smoke.mjs"
+  },
+  {
+    "id": "CT-12.03",
+    "feature": "Alta, reasignación, baja y reactivación de empleados",
+    "spec": "docs/sdd/modules/settings.md",
+    "screen": "components/Configuration/ConfigurationScreen.tsx",
+    "service": "services/configuration.ts",
+    "validation": "tests/configuration.integration.mjs y tests/browser.smoke.mjs"
+  },
+  {
+    "id": "CT-12.04",
+    "feature": "Actividad y aislamiento administrativo",
+    "spec": "docs/sdd/modules/settings.md",
+    "screen": "components/Configuration/ConfigurationScreen.tsx",
+    "service": "services/configuration.ts",
+    "validation": "tests/configuration.integration.mjs y tests/browser.smoke.mjs"
+  }
+]

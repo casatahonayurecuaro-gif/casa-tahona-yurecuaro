@@ -1,0 +1,210 @@
+[
+  {
+    "path": "components/Vinos/VinosCampaignsScreen.tsx",
+    "sha256": "8bc5f17a8c20061582d66a10e51495c253395556fe40cc86fd5b4cd58e31c1f3"
+  },
+  {
+    "path": "components/Vinos/VinosCustomCutScreen.tsx",
+    "sha256": "c967256a818c77555652fd9027f4177047bdac8caf02707fe421d789cb69ef46"
+  },
+  {
+    "path": "components/Vinos/consumption-new.css",
+    "sha256": "240375e090b33d79c5a6566ff75cd3d332be54a859eb24fbc09e937198d3eadb"
+  },
+  {
+    "path": "components/Vinos/VinosReportsScreen.tsx",
+    "sha256": "d8aa369eebb0ed8b2dec8f7094e5993499026011ebb3ebca92fadeeffde418d9"
+  },
+  {
+    "path": "components/Vinos/VinosProductModal.tsx",
+    "sha256": "9569add2a3a5e1fc47b8ad665316f407eb9dbc8c52fd772baacb0d39f11ab303"
+  },
+  {
+    "path": "components/Vinos/VinosConsumptionScreen.tsx",
+    "sha256": "8df59053ba34dae05608cb2260290fd46bf41fcca2377f82b54b58a17919cba0"
+  },
+  {
+    "path": "components/Vinos/VinosAuditScreen.tsx",
+    "sha256": "0fed6c74e4c2209b9320ceac4f5b186a67f779a9dfd3bc593d9afe101ccf4212"
+  },
+  {
+    "path": "components/Vinos/consumption.css",
+    "sha256": "cf26eb388c514dde525fcc8a72f3c39cad0ecab6c35ce94b0c55923ea289f62f"
+  },
+  {
+    "path": "components/Vinos/VinosCustomersScreen.tsx",
+    "sha256": "89b70c052fec1056691853fa9bc64fd5ce4982ce96eeda6fa3988197407b2260"
+  },
+  {
+    "path": "components/Vinos/VinosConsumptionAlerts.tsx",
+    "sha256": "d19c43cbe2f21ca2b2a128abd4140100dacc92e717bd24657f1bba6f0379d288"
+  },
+  {
+    "path": "components/Vinos/VinosPhysicalInventoryScreen.tsx",
+    "sha256": "f3e193a13a706dd0e7c044d910e97860d9874821c82098115d283d300b6cc42e"
+  },
+  {
+    "path": "components/Vinos/VinosProductsScreen.tsx",
+    "sha256": "4c777305180a5737ceb8842d36becf6844e74ed2cd189d0ded7628d1fd5e3565"
+  },
+  {
+    "path": "components/Vinos/VinosPOSScreen.tsx",
+    "sha256": "357246be770568c4a08539770e88061649b78a09545801e3497e8b51f835d571"
+  },
+  {
+    "path": "components/Vinos/consumption-cancel.css",
+    "sha256": "414ac17bd375d8d576098c2c276d9164a98a13a6af743c43a796f2c4de9d9eb4"
+  },
+  {
+    "path": "components/Vinos/VinosPurchasesScreen.tsx",
+    "sha256": "9dadbd6ffb2bc1a3336c0b00a7e9e06c49e5a134282398a645f48075d4f2b95e"
+  },
+  {
+    "path": "components/Vinos/VinosInventoryDeleteModal.tsx",
+    "sha256": "ee5cb31e809dc3a67ee002ac03763bc3d2ebf05d50211a4fab9b4686942f2c78"
+  },
+  {
+    "path": "services/vinos/walletHistoryPdf.ts",
+    "sha256": "db91ea7813e892c011cdd2385eaf04a67f9e4c3919d80d0bc8c5c9de00fe46b4"
+  },
+  {
+    "path": "services/vinos/saleTicketPdf.ts",
+    "sha256": "2b9ac07a5e0bbb5dcf7bb97f0a9d0c464b979f0a8d9fd1112da479ca8d6e98b3"
+  },
+  {
+    "path": "services/vinos/consumption.service.ts",
+    "sha256": "0bb3064d7a61d2f894e1c42999e5f65f8a31210980e590fa342415a535a95dbb"
+  },
+  {
+    "path": "services/vinos/consumptionTicket.ts",
+    "sha256": "5aa37236710ad57653874ecfe5f82f807d4200372b2ac4583d16e97182341ccf"
+  },
+  {
+    "path": "services/vinos/customerStatementPdf.ts",
+    "sha256": "eebc71ce673f133378793620e8eb8c4fdc70a0de06c616abf69fae6e551d452b"
+  },
+  {
+    "path": "services/vinos/physicalInventoryPdf.ts",
+    "sha256": "ad213aae035ea0eaac3967d348cadeae750d10caaf3fa5b05f9ae46afcd60111"
+  },
+  {
+    "path": "services/vinos/purchases.service.ts",
+    "sha256": "1c34a42d1f9aedec78021d86fd1c300b70c686e523134f445b8bb1b489680429"
+  },
+  {
+    "path": "services/vinos/productUoms.service.ts",
+    "sha256": "674371532b73daeb1f7bbfc88ef1069096b35605041829f051dbf8c454f1ae39"
+  },
+  {
+    "path": "services/vinos/physicalInventoryCatalog.service.ts",
+    "sha256": "0316a1ddaab262ce3f7ec36ae182cc929eca04d2945472f81e65cbfd0b7dd601"
+  },
+  {
+    "path": "services/vinos/cashRegisterReceiptPdf.ts",
+    "sha256": "e52f98d1fef79bc9a4939dec402cffc64779088cf908a54718bec23433fcb417"
+  },
+  {
+    "path": "services/vinos/sales.service.ts",
+    "sha256": "0cdd8923ca378ef1dfa381a6b94e518f69c296a5abf16379a55566c1d8aec16e"
+  },
+  {
+    "path": "services/vinos/physicalInventoryDeletion.service.ts",
+    "sha256": "d0cdcf502391c18a9ae88d53daba0c72b5708d3d0239990aef2ecb38f604594d"
+  },
+  {
+    "path": "services/vinos/physicalInventory.service.ts",
+    "sha256": "e2067a4fa61d3a6c35fc9fae9a1fab7ec46b66e81aa914594e40d25ae6c4f023"
+  },
+  {
+    "path": "services/vinos/reports.service.ts",
+    "sha256": "7e020ce6caa5485f52e3cacbd4a780dd4ec831902cc862473b2cc4baad97ffdd"
+  },
+  {
+    "path": "services/vinos/catalog.service.ts",
+    "sha256": "0d0893e184aba3ff53807235047883b58a1435520bd03309bf3d3523e8baf75a"
+  },
+  {
+    "path": "services/vinos/campaigns.service.ts",
+    "sha256": "ffcb87c47a0b0cc44a877a35bf2d3806fe0059f1e4e553bd686a8c0dca3bc5cc"
+  },
+  {
+    "path": "services/vinos/documentUpload.service.ts",
+    "sha256": "44c1e297171e25c55c52bb37f85e99b9a4ad7a0313c856eb6dc52b324acfd334"
+  },
+  {
+    "path": "services/vinos/customerMgmt.service.ts",
+    "sha256": "7414b7d8fdc0490205026808496761210623e789c0225a8963b3ea78b4bf9e51"
+  },
+  {
+    "path": "services/vinos/customers.service.ts",
+    "sha256": "98afbf51292ff64d5dcdaacd182b1d23f14ba0d0b3fa594262d8f59c6727bbe8"
+  },
+  {
+    "path": "services/vinos/cashRegister.service.ts",
+    "sha256": "c7c581fe87db8ff25a6cefeb2f397ac464ff0cd35261b50c7e7cc0d5dc551f5f"
+  },
+  {
+    "path": "services/vinos/productsListPdf.ts",
+    "sha256": "83bae0b8d1e1e6095907d2ca2d67ad960ba5945083daf3a115a2139f633deb16"
+  },
+  {
+    "path": "services/vinos/creditPaymentReceiptPdf.ts",
+    "sha256": "cf64f93a58780d29e3c662f21ac928826ef4dd15bcbd581ca5e4af4b2e9aef4f"
+  },
+  {
+    "path": "services/vinos/products.service.ts",
+    "sha256": "2621e2a445f7c0219496908253b518277e348c5bd3d0f7261811e9378cf9d0d4"
+  },
+  {
+    "path": "components/common/AssistantDrawer.tsx",
+    "sha256": "490248f5a4cb6640a527acf3b7610f631cae7f7870488c935a1164f05831f4d7"
+  },
+  {
+    "path": "components/common/FeedbackModal.tsx",
+    "sha256": "2a68cec1b44c0febc687423f4aa425250c4d2b9c711d4c3821d365c614a1b05a"
+  },
+  {
+    "path": "components/common/ManagerInsightsPanel.tsx",
+    "sha256": "ad2fa9a037fbb622f267088aecdbd4eca958106c02756118720fffb151604e70"
+  },
+  {
+    "path": "components/common/Toast.tsx",
+    "sha256": "85ae978a2b50eae6969ff6ea690d3add5afca489a71e84742cbd5075048673f2"
+  },
+  {
+    "path": "components/common/ConfirmModal.tsx",
+    "sha256": "cbad43c978307e12505377896ea4692cee31846c8a2790cf040e5b425de763eb"
+  },
+  {
+    "path": "components/common/CustomerSearchSelect.tsx",
+    "sha256": "962e5e0840e9f80a0c2b0301e6eff901088f87a0f22abbefd2e4dfa5f90135df"
+  },
+  {
+    "path": "components/common/StatusModal.tsx",
+    "sha256": "d85cac6b2ee3ac2ac7ccca0d932905b926136573ebb461abc3125f3920a5b9d4"
+  },
+  {
+    "path": "types.ts",
+    "sha256": "fa9de9c9ea095affc67e773f2334fbae29ad12cfb3f1dbcead99f22df2cb712d"
+  },
+  {
+    "path": "services/currency.ts",
+    "sha256": "060e9b120cdec4917051527bc888a92db0149220f7f8b4454af9dfeaff73d549"
+  },
+  {
+    "path": "services/printing/qzTrayCashDrawer.ts",
+    "sha256": "487df1362bbc988cccb63f48d242e847b28508ddf49868b9b4f7313e376f3b8a"
+  },
+  {
+    "path": "components/Auth/LoginScreen.tsx",
+    "sha256": "9e3d2193ebc34c32a2de1b7a95cab17fde6caf943712dc536e611897796aaf1b"
+  },
+  {
+    "path": "public/imagen-login-01.jpg",
+    "sha256": "739028085a07fe4111e272abd87476a3883bc271391387be53ed09281434b8b7"
+  },
+  {
+    "path": "public/lopar-watermark.png",
+    "sha256": "098ef55f9ddc8f0f3f40f811c80601827d3c823760c9ad8cfcc6eed88f27d9d8"
+  }
+]

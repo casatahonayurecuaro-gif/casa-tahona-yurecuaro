@@ -1,0 +1,43 @@
+{
+  "name": "casa-tahona",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --hostname 0.0.0.0 --port 3100",
+    "build": "next build",
+    "start": "next start --hostname 0.0.0.0 --port 3100",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.cjs tests/*.test.mjs",
+    "test:db": "node tests/database.integration.mjs",
+    "test:configuration": "node tests/configuration.integration.mjs",
+    "verify:contracts": "node scripts/verify-contracts.mjs",
+    "supabase:start": "supabase start",
+    "supabase:stop": "supabase stop",
+    "local:configure": "node scripts/configure-local.mjs",
+    "local:seed": "node scripts/seed-local.mjs",
+    "local:access": "node -e \"console.log(JSON.stringify(JSON.parse(require('node:fs').readFileSync('.local-access.json','utf8')),null,2))\"",
+    "test:browser": "node tests/browser.smoke.mjs",
+    "verify:source": "node scripts/verify-source.mjs"
+  },
+  "dependencies": {
+    "next": "16.5.1",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "@supabase/supabase-js": "^2.90.1",
+    "lucide-react": "^0.562.0",
+    "pdf-lib": "^1.17.1",
+    "recharts": "^2.12.7"
+  },
+  "devDependencies": {
+    "typescript": "~5.8.2",
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "tailwindcss": "^3.4.19",
+    "postcss": "^8.5.6",
+    "autoprefixer": "^10.4.23",
+    "@playwright/test": "latest",
+    "supabase": "3.6.0"
+  }
+}
