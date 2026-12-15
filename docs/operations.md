@@ -60,7 +60,7 @@ La migración de datos históricos, archivos externos y usuarios del sistema ant
 
 El Worker se llama `casa-tahona-yurecuaro`. `wrangler.jsonc` fija ese nombre y el mismo servicio en `WORKER_SELF_REFERENCE`. OpenNext genera `.open-next/worker.js` y los recursos estáticos. Los archivos `.dev.vars`, `.wrangler/` y `.open-next/` quedan excluidos del repositorio.
 
-En Workers Builds se pueden conservar los comandos actuales `npm run build` y `npx wrangler deploy`. El comando de compilación de Wrangler prepara el paquete OpenNext. Para evitar compilar Next.js dos veces en CI, usa `npm run build:cloudflare` como build command y `npm run deploy` como deploy command.
+En Workers Builds usa `npm run build:cloudflare` como build command y `npm run deploy` como deploy command. El primer paso genera el paquete OpenNext y el segundo publica ese paquete. Para validar el comando de publicación localmente, ejecuta `npm run deploy -- --dry-run` después de compilar.
 
 En Settings → Build → Build variables and secrets, configura `NEXT_PUBLIC_SUPABASE_URL` y `NEXT_PUBLIC_SUPABASE_ANON_KEY` con el proyecto Supabase remoto. En Settings → Variables and Secrets agrega también esas dos variables y `SUPABASE_SERVICE_ROLE_KEY` como secreto del servidor. El cambio de variables públicas requiere un nuevo build. Wrangler conserva las variables configuradas en el panel.
 

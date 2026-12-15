@@ -22,3 +22,9 @@ Se incorporan Wrangler y OpenNext con versiones fijadas, configuración del Work
 - La API de empleados autenticó al administrador y devolvió HTTP 400 para un formulario vacío, validando las variables del servidor.
 - Las 32 pruebas existentes y la verificación de contratos pasaron.
 - El instalador reporta cuatro alertas moderadas transitivas en la herramienta de compilación OpenNext, relacionadas con Terser y mapas de código fuente. Se conserva la versión del adaptador que completó la compilación en Cloudflare.
+
+## Corrección del comando de publicación
+
+El intento remoto del 15 de diciembre terminó con `Unknown argument: build` al pasar `--no-build` a Wrangler desde OpenNext. Se retira esa opción y el comando personalizado de compilación de Wrangler. Workers Builds ejecuta `npm run build:cloudflare` y después `npm run deploy`. La aceptación incluye ejecutar el comando de publicación con `--dry-run` y confirmar que genera el paquete sin subirlo.
+
+La verificación `npm run deploy -- --dry-run` terminó con código 0 en Wrangler 4.173.1, empaquetó el Worker y mostró el enlace correcto a `casa-tahona-yurecuaro`.

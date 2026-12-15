@@ -20,8 +20,8 @@
     "test:browser": "node tests/browser.smoke.mjs",
     "verify:source": "node scripts/verify-source.mjs",
     "build:cloudflare": "opennextjs-cloudflare build",
-    "deploy": "opennextjs-cloudflare deploy -- --keep-vars --no-build",
-    "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview -- --no-build"
+    "deploy": "opennextjs-cloudflare deploy -- --keep-vars",
+    "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.90.1",

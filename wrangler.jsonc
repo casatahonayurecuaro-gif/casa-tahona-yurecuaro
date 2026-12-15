@@ -3,7 +3,10 @@
   "name": "casa-tahona-yurecuaro",
   "main": ".open-next/worker.js",
   "compatibility_date": "2026-12-08",
-  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "compatibility_flags": [
+    "nodejs_compat",
+    "global_fetch_strictly_public"
+  ],
   "workers_dev": true,
   "keep_vars": true,
   "assets": {
@@ -15,8 +18,5 @@
       "binding": "WORKER_SELF_REFERENCE",
       "service": "casa-tahona-yurecuaro"
     }
-  ],
-  "build": {
-    "command": "npm run build:cloudflare"
-  }
+  ]
 }
