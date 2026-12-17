@@ -1,6 +1,8 @@
 import { createClient } from '@supabase/supabase-js';
 import { NextResponse } from 'next/server';
 
+const usernamePattern = /^[a-z0-9][a-z0-9._-]{2,49}$/;
+const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const uuid = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 const clientOptions = { auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false } };
 
@@ -36,7 +38,8 @@ export async function POST(request: Request) {
   const name = readText('full_name');
   const phone = readText('phone');
   const position = readText('position');
-  const email = readText('email').toLowerCase();
+  const username = readText('username').toLowerCase();
+  const legacyEmail = readText('email').toLowerCase();
   const role = readText('role_id');
   const password = typeof values.password === 'string' ? values.password : '';
   const branches: unknown = values.branch_ids;
@@ -47,30 +50,38 @@ export async function POST(request: Request) {
       || !branches.every(item => Number.isSafeInteger(item) && item > 0) || typeof active !== 'boolean') {
     return error('Completa los datos, el rol y las sucursales del empleado.', 400);
   }
-  if (create && (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.length > 254 || password.length < 10 || password.length > 72)) {
-    return error('Ingresa un correo válido y una contraseña inicial de 10 a 72 caracteres.', 400);
+  if (username && !usernamePattern.test(username) && !(id && username.length <= 254 && emailPattern.test(username))) {
+    return error('El usuario debe tener de 3 a 50 caracteres y usar letras, números, puntos, guiones o guiones bajos.', 400);
+  }
+  if (create && !username && (!emailPattern.test(legacyEmail) || legacyEmail.length > 254)) {
+    return error('Ingresa un usuario para la nueva cuenta.', 400);
+  }
+  if (create && (password.length < 10 || password.length > 72)) {
+    return error('Ingresa una contraseña inicial de 10 a 72 caracteres.', 400);
   }
 
   const admin = createClient(url, serviceKey, clientOptions);
   let employeeId = id;
   if (create) {
+    const email = username ? `empleado-${crypto.randomUUID()}@usuarios.casa-tahona.local` : legacyEmail;
     const { data, error: createError } = await admin.auth.admin.createUser({ email, password, email_confirm: true, user_metadata: { full_name: name } });
     if (createError || !data.user) {
-      return error(createError?.code === 'email_exists' ? 'Ya existe una cuenta con ese correo.' : 'No se pudo crear la cuenta. Revisa el correo y la contraseña.', 400);
+      return error(createError?.code === 'email_exists' ? 'Ya existe una cuenta con esos datos.' : 'No se pudo crear la cuenta. Revisa el usuario y la contraseña.', 400);
     }
     employeeId = data.user.id;
   }
 
-  const { error: saveError } = await admin.rpc('save_configuration_employee', {
+  const { error: saveError } = await admin.rpc('save_configuration_employee_with_username', {
     p_actor: user.id, p_branch: branch, p_user: employeeId, p_create: create,
     p_name: name, p_phone: phone, p_position: position, p_role: role,
-    p_branches: [...new Set(branches)], p_active: active,
+    p_branches: [...new Set(branches)], p_active: active, p_username: username || null,
   });
   if (saveError) {
     if (create) {
       const { error: cleanupError } = await admin.auth.admin.deleteUser(employeeId);
       if (cleanupError) console.error('No se pudo compensar el alta de empleado', cleanupError.code);
     }
+    if (saveError.code === '23505') return error('Ese usuario ya existe. Elige otro nombre de usuario.', 409);
     if (saveError.code === '42501') return error('El empleado, rol o sucursal no pertenece a esta organización.', 403);
     return error('No se registraron los cambios del empleado. Revisa sus datos y sucursales.', 400);
   }

@@ -14,7 +14,7 @@ import { modules } from './modules';
 import { permissionGroups } from '../../services/configurationPermissions';
 import { ModuleContext } from './ModuleContent';
 
-type Membership = { branch_id: number; role: string; permissions: string[]; configuration_role_id: string | null; fullName?: string; branch: {id: number; code: string; name: string; address: string; is_active: boolean} };
+type Membership = { branch_id: number; role: string; permissions: string[]; configuration_role_id: string | null; fullName?: string; username?: string; branch: {id: number; code: string; name: string; address: string; is_active: boolean} };
 export default function TahonaApp({ children }: { children: ReactNode }) {
   const pathname = usePathname();
   const router = useRouter();
@@ -24,7 +24,7 @@ export default function TahonaApp({ children }: { children: ReactNode }) {
   const [loading, setLoading] = useState(isConfigured);
   const [error, setError] = useState('');
   const [menu, setMenu] = useState(false);
-  const [email, setEmail] = useState('');
+  const [login, setLogin] = useState('');
   const sidebar = useRef<HTMLElement>(null);
   const closeMenu = useCallback(() => setMenu(false), []);
   useOverlayFocus(sidebar, menu, closeMenu);
@@ -52,21 +52,21 @@ export default function TahonaApp({ children }: { children: ReactNode }) {
         ]);
         if (membersResult.error) throw membersResult.error;
         if (permissionsResult.error) throw permissionsResult.error;
-        const assignments = new Map<number, { permissions: string[]; full_name: string | null }>(
+        const assignments = new Map<number, { permissions: string[]; full_name: string | null; username: string | null }>(
           (permissionsResult.data ?? []).map(row => [row.branch_id, row]),
         );
         const rows = ((membersResult.data ?? []) as unknown as Membership[])
           .filter(row => row.branch?.is_active && assignments.has(row.branch_id))
           .map(row => {
             const assignment = assignments.get(row.branch_id)!;
-            return { ...row, permissions: assignment.permissions, fullName: assignment.full_name ?? undefined };
+            return { ...row, permissions: assignment.permissions, fullName: assignment.full_name ?? undefined, username: assignment.username ?? undefined };
           });
         if (!rows.length) throw new Error('Tu usuario no tiene sucursales autorizadas. Solicita acceso al administrador.');
         if (!alive || version !== generation) return;
         const saved = Number(sessionStorage.getItem('casa-tahona-branch'));
         const selected = rows.find(row => row.branch_id === saved) ?? rows[0];
-        setMemberships(rows); setBranchId(selected.branch_id); setActiveBranch(selected.branch_id); setEmail(session.user.email ?? '');
-        setUser({id:session.user.id,authUserId:session.user.id,email:session.user.email,name:selected.fullName || session.user.user_metadata.full_name || session.user.email || 'Usuario',username:session.user.email || '',role:selected.role === 'admin' ? Role.ADMIN : Role.CAJERO,active:true,businessUnits:['vinos'],allowedBranchDbIds:rows.map(row=>row.branch_id),permissions:selected.permissions,configurationRole:Boolean(selected.configuration_role_id)});
+        setMemberships(rows); setBranchId(selected.branch_id); setActiveBranch(selected.branch_id); setLogin(selected.username || session.user.email || '');
+        setUser({id:session.user.id,authUserId:session.user.id,email:session.user.email,name:selected.fullName || session.user.user_metadata.full_name || session.user.email || 'Usuario',username:selected.username || session.user.email || '',role:selected.role === 'admin' ? Role.ADMIN : Role.CAJERO,active:true,businessUnits:['vinos'],allowedBranchDbIds:rows.map(row=>row.branch_id),permissions:selected.permissions,configurationRole:Boolean(selected.configuration_role_id)});
         setError('');
       } catch (e) { if (alive && generation === version) {setError(e instanceof Error ? e.message : 'No se pudo cargar la sesión.');setUser(null);} }
       finally { if (alive && generation === version) setLoading(false); }
@@ -111,7 +111,8 @@ export default function TahonaApp({ children }: { children: ReactNode }) {
     const membership = memberships.find(row => row.branch_id === id);
     if (!membership) return;
     setActiveBranch(id); setBranchId(id); sessionStorage.setItem('casa-tahona-branch',String(id));
-    setUser({...user,role:membership.role==='admin'?Role.ADMIN:Role.CAJERO,permissions:membership.permissions,configurationRole:Boolean(membership.configuration_role_id)});
+    setLogin(membership.username || user.email || '');
+    setUser({...user,username:membership.username || user.email || '',role:membership.role==='admin'?Role.ADMIN:Role.CAJERO,permissions:membership.permissions,configurationRole:Boolean(membership.configuration_role_id)});
   };
   const groups = [
     { label: 'Operación', items: modules.slice(0, 6) },
@@ -159,7 +160,7 @@ export default function TahonaApp({ children }: { children: ReactNode }) {
         </nav>
         <div className="ui-sidebar-footer">
           <div className="ui-avatar" aria-hidden="true">{initials}</div>
-          <div className="ui-sidebar-account"><strong>{user.name}</strong><span>{email}</span></div>
+          <div className="ui-sidebar-account"><strong>{user.name}</strong><span>{login}</span></div>
           <button type="button" aria-label="Cerrar sesión" title="Cerrar sesión" onClick={() => void authService.signOut().catch(e => setError(e.message))}>
             <LogOut size={18} aria-hidden="true" />
           </button>

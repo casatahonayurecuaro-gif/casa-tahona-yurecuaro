@@ -120,7 +120,7 @@ function ConfigurationEditor({ editor, data, close, complete }: {
           const branchIds = form.getAll('branch').map(Number);
           if (!branchIds.length) throw new Error('Asigna al menos una sucursal al empleado.');
           await saveEmployee({
-            id: employee?.user_id, full_name: value('name'), email: value('email'),
+            id: employee?.user_id, full_name: value('name'), username: value('username'),
             password: String(form.get('password') ?? ''), phone: value('phone'), position: value('position'),
             role_id: value('role'), branch_ids: branchIds, active: employee?.active ?? true,
           });
@@ -170,7 +170,7 @@ function ConfigurationEditor({ editor, data, close, complete }: {
       </>}
       {editor.kind === 'employee' && <>
         <Field label="Nombre completo"><input name="name" autoComplete="name" className={fieldStyle} required maxLength={120} defaultValue={employee?.full_name} /></Field>
-        <Field label="Correo de acceso"><input name="email" type="email" className={fieldStyle} required maxLength={254} readOnly={Boolean(employee)} defaultValue={employee?.email} /></Field>
+        <Field label="Usuario"><input name="username" autoComplete="username" autoCapitalize="none" spellCheck={false} className={fieldStyle} required minLength={3} maxLength={employee?.username?.includes('@') ? 254 : 50} defaultValue={employee?.username} /></Field>
         {!employee && <Field label="Contraseña inicial"><input name="password" type="password" className={fieldStyle} required minLength={10} maxLength={72} autoComplete="new-password" /></Field>}
         <div className="grid gap-4 sm:grid-cols-2">
           <Field label="Teléfono"><input name="phone" type="tel" className={fieldStyle} maxLength={40} defaultValue={employee?.phone} /></Field>
@@ -278,11 +278,11 @@ export default function ConfigurationScreen({ selectedBranchId, currentUser }: {
 
           {tab === 'employees' && <>
             {!data.roles.length && <p className="m-3 rounded-lg bg-brand-50 px-4 py-3 text-sm text-brand-800">Crea un rol personalizado para poder añadir empleados.</p>}
-            <SettingsTable headers={['Empleado', 'Contacto', 'Rol', 'Sucursales', 'Estado', 'Acciones']}>
-              <tr><td><strong>{currentUser.name}</strong><p className="text-xs text-slate-600">Tu cuenta</p></td><td>{currentUser.email}</td><td>Administrador</td><td>Organización</td><td><State active off="Baja" /></td><td>Cuenta del sistema</td></tr>
+            <SettingsTable headers={['Empleado', 'Usuario', 'Rol', 'Sucursales', 'Estado', 'Acciones']}>
+              <tr><td><strong>{currentUser.name}</strong><p className="text-xs text-slate-600">Tu cuenta</p></td><td>{currentUser.username}</td><td>Administrador</td><td>Organización</td><td><State active off="Baja" /></td><td>Cuenta del sistema</td></tr>
               {data.employees.map(employee => <tr key={employee.user_id}>
                 <td><strong>{employee.full_name}</strong><p className="text-xs text-slate-600">{employee.position || '—'}</p></td>
-                <td>{employee.email}<p className="text-xs text-slate-600">{employee.phone || '—'}</p></td>
+                <td>{employee.username || '—'}</td>
                 <td>{data.roles.find(role => role.id === employee.role_id)?.name ?? '—'}</td>
                 <td>{data.branches.filter(branch => employee.branch_ids.includes(branch.id)).map(branch => branch.name).join(', ')}</td>
                 <td><State active={employee.active} off="Baja" /></td>

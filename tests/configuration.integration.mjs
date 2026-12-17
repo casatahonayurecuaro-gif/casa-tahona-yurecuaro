@@ -83,7 +83,7 @@ try {
     p_id: null, p_name: 'Escalación inválida', p_description: '', p_permissions: ['*'],
   })).error);
   const employeeInput = {
-    full_name: 'Empleado de prueba', email: `employee-${sandbox}@casa-tahona.local`, password,
+    full_name: 'Empleado de prueba', username: `employee-${sandbox}`, password,
     phone: '1234', position: 'Operación', role_id: role, branch_ids: [branchId], active: true,
   };
   async function employeeRequest(payload, jwt = token, branch = home.branch) {
@@ -99,13 +99,53 @@ try {
   createdUsers.push(employeeId);
   snapshot = ok(await admin.rpc('configuration_snapshot'));
   assert.equal(snapshot.employees[0].phone, '1234');
+  assert.equal(snapshot.employees[0].username, employeeInput.username);
+  const authEmail = ok(await root.auth.admin.getUserById(employeeId)).user.email;
   const employee = browserClient(branchId);
-  const employeeLogin = ok(await employee.auth.signInWithPassword({ email: employeeInput.email, password }));
+  const employeeLogin = ok(await employee.auth.signInWithPassword({ email: authEmail, password }));
   assert.ok((await employee.rpc('configuration_snapshot')).error);
   assert.equal((await employeeRequest(employeeInput, employeeLogin.session.access_token, branchId)).status, 403);
   assert.equal((await employeeRequest({ ...employeeInput, id: employeeId, branch_ids: [other.branch] })).status, 403);
   assert.ok((await admin.rpc('delete_configuration_role', { p_id: role })).error);
   console.log('PASS: roles, alta real de Auth y bloqueo de administración para empleados');
+  async function usernameLogin(username) {
+    const response = await fetch('http://127.0.0.1:3100/api/auth/acceso', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ identifier: username, password }),
+    });
+    return { status: response.status, body: await response.json() };
+  }
+  assert.equal((await usernameLogin(employeeInput.username.toUpperCase())).status, 200);
+  const beforeDuplicate = ok(await root.auth.admin.listUsers({ page: 1, perPage: 1000 })).users.length;
+  assert.equal((await employeeRequest(employeeInput)).status, 409);
+  assert.equal(ok(await root.auth.admin.listUsers({ page: 1, perPage: 1000 })).users.length, beforeDuplicate);
+  assert.equal((await employeeRequest({ ...employeeInput, username: 'usuario inválido' })).status, 400);
+  const renamed = 'renamed-' + sandbox;
+  assert.equal((await employeeRequest({ ...employeeInput, id: employeeId, username: renamed })).status, 200);
+  assert.equal((await usernameLogin(employeeInput.username)).status, 401);
+  assert.equal((await usernameLogin(renamed)).status, 200);
+  employeeInput.username = renamed;
+
+  const simultaneous = await Promise.all([
+    employeeRequest({ ...employeeInput, username: 'race-' + sandbox }),
+    employeeRequest({ ...employeeInput, username: 'race-' + sandbox }),
+  ]);
+  for (const response of simultaneous) {
+    if (response.status === 201) createdUsers.push(response.body.id);
+  }
+  assert.deepEqual(simultaneous.map(response => response.status).sort(), [201, 409]);
+
+  const legacyInput = { ...employeeInput, email: 'legacy-' + sandbox + '@casa-tahona.local' };
+  delete legacyInput.username;
+  const legacy = await employeeRequest(legacyInput);
+  assert.equal(legacy.status, 201, JSON.stringify(legacy.body));
+  createdUsers.push(legacy.body.id);
+  assert.equal((await employeeRequest({ ...legacyInput, id: legacy.body.id, phone: '4321' })).status, 200);
+  snapshot = ok(await admin.rpc('configuration_snapshot'));
+  assert.equal(snapshot.employees.find(employee => employee.user_id === legacy.body.id).username, legacyInput.email);
+  assert.equal((await usernameLogin(legacyInput.email)).status, 200);
+  console.log('PASS: alta sin correo, acceso, edición del usuario, duplicados concurrentes y compatibilidad anterior');
+
 
   const scope = { tenant_id: home.tenant, scope_branch_id: branchId };
   const product = ok(await root.from('products').insert({ ...scope, sku: 'PRUEBA', name: 'Producto' }).select('id').single()).id;

@@ -38,7 +38,7 @@ Después de cambiar código: detener `web`, ejecutar `npm run build` y volver a 
 
 En **Sistema → Configuración**, el administrador puede crear una sucursal, cambiar sus datos, ocultarla y reactivarla. Al crearla, los administradores de la organización reciben acceso y pueden comenzar a cargar los catálogos de esa sucursal desde la aplicación.
 
-Para habilitar a un empleado, primero crea un rol con los permisos necesarios. Después usa **Empleados → Nuevo empleado** para registrar su correo, contraseña inicial, datos personales y sucursales. La baja revoca sus accesos y conserva el historial.
+Para habilitar a un empleado, primero crea un rol con los permisos necesarios. Después usa **Empleados → Nuevo empleado** para registrar su usuario, contraseña inicial, datos personales y sucursales. La baja revoca sus accesos y conserva el historial.
 
 El primer administrador de una organización se provisiona mediante Supabase Auth y una membresía activa `admin` con permisos `['*']`. El alta de los demás empleados utiliza la clave `SUPABASE_SERVICE_ROLE_KEY` en el servidor Next.js.
 

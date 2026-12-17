@@ -7,7 +7,7 @@ export type ConfigurationRole = {
   id: string; name: string; description: string; permissions: string[];
 };
 export type ConfigurationEmployee = {
-  user_id: string; full_name: string; email: string; phone: string; position: string;
+  user_id: string; full_name: string; username: string; email?: string; phone: string; position: string;
   role_id: string; branch_ids: number[]; active: boolean;
 };
 export type ConfigurationSnapshot = {
