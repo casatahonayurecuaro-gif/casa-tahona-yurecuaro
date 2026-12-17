@@ -24,7 +24,10 @@ export async function POST(request: Request) {
 
   const admin = createClient(url, serviceKey, options);
   const { data: email, error: lookupError } = await admin.rpc('login_email_for_username', { p_username: identifier });
-  if (lookupError || !email) {
+  if (lookupError) {
+    return reply({ error: 'No se pudo verificar el usuario. Revisa la configuración del servidor.' }, 503);
+  }
+  if (!email) {
     return reply({ error: 'Usuario o contraseña incorrectos.' }, 401);
   }
 
