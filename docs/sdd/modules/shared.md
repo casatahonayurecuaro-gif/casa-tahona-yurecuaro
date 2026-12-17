@@ -59,3 +59,5 @@ Criterio de aceptación: con sesión válida y sucursal autorizada, reproducir e
 ## Cambios deliberados respecto al original
 
 Consultar [decisiones de arquitectura](../../adr/0001-extraction.md). Se conserva el comportamiento de la interfaz; la autenticación, auditoría, adjuntos y las operaciones transaccionales usan la infraestructura independiente. Las credenciales, datos históricos y servidores originales no forman parte de la copia.
+
+El acceso admite el correo de Supabase Auth y el username del perfil activo. El alias se autentica en el servidor y se instala en el cliente la sesión de Supabase. La cuenta principal conserva sus permisos al cambiar el alias.
